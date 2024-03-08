@@ -1,7 +1,7 @@
 Answer with 🥸😶‍🌫️🤐🫣🤐😅✅
 
 1. Ik kan uitleggen wat Node.js is en waarvoor het gebruikt wordt 😅
-2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt 
+2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt 🥸
 3. Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js ✅
 4. Ik kan met commando’s in de terminal een Node.js project stoppen en starten ✅
 5. Ik weet waarom ik mijn Node.js project regelmatig moet herstarten en kan dit uitleggen ✅
