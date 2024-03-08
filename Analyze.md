@@ -1,5 +1,7 @@
 
-## approach 
+## Approach 
+
+My approach for this project is to recreate the website of Red Pers with all the necessary components and API-data and 
 
 
 
