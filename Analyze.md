@@ -3,6 +3,7 @@
 
 
 
+![IMG_4940](https://github.com/christoph3r3w/server-side-rendering-server-side-website/assets/144007933/0c510f97-16ba-4f39-a826-8e55f88b17d2)
 
 
 
