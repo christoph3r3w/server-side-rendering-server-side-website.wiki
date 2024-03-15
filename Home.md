@@ -11,4 +11,9 @@ this sprint was suboptimal. I have gained a better perspective on server-side re
 
 **Client**
 the review with the client focused on the functionality of the website and the overall design elements they wanted to see.
-for the first cycle, we all worked with the design they had, which was agreed upon, for their website. but they pointed out that they were looking to see a bit more creativity on the general design, which will be addressed in the next sprint.
+for the first cycle, we all worked with the design they had, which was agreed upon, for their website. but they pointed out that they were looking to see a bit more creativity in the general design, which will be addressed in the next sprint.
+
+also, the following was addressed 
+1. I accomplished to make a website and to use a WordPress API to get specific data queries to load content.
+2. My struggle point was figuring out how to filter specific data using serverside code.
+3. The general goal for this project was pretty straightforward. when it came to serverside rendering I asked for help more often than I normally would to help clarify the subject, yet i still feel like i lack confidence on the subject.
