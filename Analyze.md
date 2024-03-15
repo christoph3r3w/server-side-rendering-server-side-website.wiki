@@ -7,8 +7,8 @@ there were some aspects I would like to redesign. but my focus is to learn as mu
 I will start by working on the briefing and the debriefing with my classmates, then make the routing for all the pages. lastly, work on the layout of the page.
 
 ## Goal
-
-To make sure everything related to the server is done and also make sure that i understand how it works. and that the website is useful 
+1. do (De)briefing
+2. To make sure everything related to the server is done and also make sure that I understand how it works. and that the website is useful 
 
 ## Iterations
 
